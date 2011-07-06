@@ -29,8 +29,8 @@ Sample test
 
 Cleanup
 --------
-    @After
-    public void reset()
-    {
-	reset();
-    }
+	@After
+	public void reset()
+	{
+		HttpMockSocket.reset();
+	}
