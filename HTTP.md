@@ -1,7 +1,7 @@
 Static import
 -------------
 
-  import static net.javacrumbs.mocksocket.http.HttpMockSocket.*;
+    import static net.javacrumbs.mocksocket.http.HttpMockSocket.*;
 
 Sample test
 -----------
