@@ -1,5 +1,20 @@
 Core API
 ========
+Core API is ment to be used for testing raw Java sockets. If you need too test HTTP connections, use the [[HTTP]] module. 
+
+Dependency
+-----------
+Add the following dependency to your build system
+
+    <dependency>
+        <groupId>net.javacrumbs</groupId>
+        <artifactId>mock-socket-core</artifactId>
+        <version>0.9.0</version>
+    </dependency>
+
+API
+---
+
 The API was inspired by [Mockito](http://mockito.org/) framework. You have to start with static import:
 
 	import static net.javacrumbs.mocksocket.MockSocket.*; 
