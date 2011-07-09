@@ -1,7 +1,20 @@
 Introduction
 -------------
-Mock Socket HTTP module provides Mockito style mocking abilities for HTTP connection testing. First of all, you have to use the following import
+Mock Socket HTTP module provides Mockito style mocking abilities for HTTP connection testing. 
 
+Dependency
+-----------
+Add the following dependency to your build system
+
+    <dependency>
+        <groupId>net.javacrumbs</groupId>
+        <artifactId>mock-socket-http</artifactId>
+        <version>0.9.0</version>
+    </dependency>
+
+API
+---
+First of all, you have to use the following import
 
     import static net.javacrumbs.mocksocket.http.HttpMockSocket.*;
 
